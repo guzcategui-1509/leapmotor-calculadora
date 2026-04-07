@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --color-leap-coral:        #64A028;
+  --color-leap-coral-dark:   #0A320A;
+  --color-leap-green-light:  #A5D273;
+  --color-leap-green-mid:    #326432;
+  --color-leap-gray-1:       #222222;
+  --color-leap-gray-2:       #999999;
+  --color-leap-gray-3:       #F2F2F2;
+  --color-leap-white:        #FFFFFF;
+  --color-leap-black:        #000000;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/assets/fonts/Montserrat-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/assets/fonts/Montserrat-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/assets/fonts/Montserrat-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/assets/fonts/Montserrat-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/assets/fonts/Montserrat-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/assets/fonts/Montserrat-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/assets/fonts/Montserrat-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/assets/fonts/Montserrat-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Colores oficiales LEAPMOTOR */
+  --leap-coral:        #64A028;   /* Color A — verde lima principal */
+  --leap-coral-dark:   #0A320A;   /* Color B — verde muy oscuro */
+  --leap-green-light:  #A5D273;   /* GREEN 1 auxiliar */
+  --leap-green-mid:    #326432;   /* GREEN 2 auxiliar */
+  --leap-gray-1:       #222222;   /* GRAY 1 */
+  --leap-gray-2:       #999999;   /* GRAY 2 */
+  --leap-gray-3:       #F2F2F2;   /* GRAY 3 */
+  --leap-white:        #FFFFFF;
+  --leap-black:        #000000;
+
+  /* Sistema dark UI (basado en regla 65/35/5) */
+  --bg-primary:        #0a0a0a;   /* casi negro */
+  --bg-secondary:      #111111;
+  --bg-card:           #161616;
+  --bg-elevated:       #1f1f1f;
+
+  --border-subtle:     rgba(255, 255, 255, 0.08);
+  --border-strong:     rgba(255, 255, 255, 0.18);
+  --border-accent:     #64A028;   /* LeapCoral para acentos selectivos */
+
+  --text-primary:      #ffffff;
+  --text-secondary:    #b8b8b8;
+  --text-tertiary:     #6e6e6e;
+  --text-accent:       #64A028;   /* LeapCoral para datos hero */
+
+  /* Glow del color de marca */
+  --coral-glow:        rgba(100, 160, 40, 0.18);
+  --coral-glow-soft:   rgba(100, 160, 40, 0.08);
+}
+
+body {
+  font-family: 'Montserrat', system-ui, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* Background sutil con grid y radial glow */
+.bg-leap-pattern {
+  background-image: 
+    radial-gradient(ellipse at top center, rgba(100, 160, 40, 0.02) 0%, transparent 60%),
+    linear-gradient(rgba(255, 255, 255, 0.012) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.012) 1px, transparent 1px);
+  background-position: top center, center, center;
+  background-size: 100% 600px, 60px 60px, 60px 60px;
+}

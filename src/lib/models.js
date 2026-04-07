@@ -1,0 +1,62 @@
+export const MODELOS = [
+  {
+    id: 'teo',
+    nombre: 'TEO',
+    nombreCompleto: 'Leapmotor TEO',
+    tipo: '100% Eléctrico',
+    descripcion: 'Compacto urbano. Ágil y eficiente para el día a día en la ciudad.',
+    imagen: '/assets/modelos/teo.png',
+    autonomia: '300 km',
+    potencia: '95 CV',
+    bateria: '31.9 kWh',
+    motor: 'Síncrono de imanes permanentes',
+    aceleracion: '0-100 km/h en 10s',
+    largo: '3.62 m',
+    pantalla: '10.1"',
+    consumoKwhKm: 0.13,
+    esREEV: false
+  },
+  {
+    id: 'c10',
+    nombre: 'C10 REEV',
+    nombreCompleto: 'Leapmotor C10 REEV',
+    tipo: 'Rango Extendido',
+    descripcion: 'SUV familiar con +1,000 km de autonomía combinada. Tu primer salto sin ansiedad.',
+    imagen: '/assets/modelos/c10.png',
+    autonomia: '+1,000 km',
+    potencia: '228 hp',
+    bateria: '28.4 kWh',
+    motor: '1.5L generador + eléctrico',
+    largo: '4.73 m',
+    pantalla: '14.6"',
+    consumoKwhKm: 0.18,
+    consumoKmGal: 75,
+    esREEV: true
+  },
+  {
+    id: 'c11',
+    nombre: 'C11 REEV',
+    nombreCompleto: 'Leapmotor C11 REEV',
+    tipo: 'SUV Premium',
+    descripcion: 'Lujo, tecnología y rendimiento. SUV premium con sistema REEV.',
+    imagen: '/assets/modelos/c11.png',
+    autonomia: '+1,000 km',
+    potencia: '272 hp',
+    consumoKwhKm: 0.19,
+    consumoKmGal: 70,
+    esREEV: true
+  },
+  {
+    id: 'c16',
+    nombre: 'C16 REEV',
+    nombreCompleto: 'Leapmotor C16 REEV',
+    tipo: 'SUV de Lujo',
+    descripcion: 'Tres filas, lujo total y autonomía extendida para viajes largos sin preocupación.',
+    imagen: '/assets/modelos/c16.png',
+    autonomia: '+1,000 km',
+    potencia: '272 hp',
+    consumoKwhKm: 0.20,
+    consumoKmGal: 65,
+    esREEV: true
+  }
+];
